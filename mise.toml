@@ -1,6 +1,6 @@
 [tools]
 go = "1.27.4"
-uv = "0.13.8"
+uv = "0.13.9"
 
 [tasks."go:build"]
 description = "workspace-local の Go キャッシュを使って marume CLI をビルド"
